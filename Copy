@@ -1,3 +1,75 @@
+
+***start goal
+## GOAL 1
+
+**Goal:** Modernize Enterprise Data Integration Through Fivetran and Snowflake
+
+**Description:**
+
+Develop and expand NYP's enterprise data integration capabilities using Fivetran and Snowflake. Configure and support Epic Clarity and Caboodle connectors, including the successful synchronization of 484 revenue tables. Establish supporting database structures and permissions. Develop a custom C# monitoring application using the Fivetran API to track enabled tables across connectors and compare source-to-destination record counts. Identify and investigate replication discrepancies, collaborate directly with Fivetran engineers to resolve synchronization issues, and implement additional data validation processes. Proactively identify and address replication variances, including ongoing collaboration with Fivetran to resolve Caboodle synchronization issues. Expand Snowflake platform knowledge and evaluate automation, scheduling, and new functionality to support future data engineering initiatives.
+
+**Categories:**
+- Digital & Tech Transformation
+- Lead in Quality & Outcomes
+- Efficiency/Timeliness/Flow
+
+**Status:** On Track
+
+---
+
+## GOAL 2
+
+**Goal:** Support Epic Cogito Cloud Migration and Modernize Downstream Data Architecture
+
+**Description:**
+
+Support NYP's transition to Epic Cogito Cloud and Microsoft Fabric by adapting existing data architecture, integrations, and reporting processes to the new environment. Work with Epic and Cloud Engineering to address connectivity, authentication, SQL compatibility, performance, and reporting requirements. Recreate required custom SQL tables and stored procedures, maintain downstream revenue data delivery for NYP, Weill Cornell, and Columbia, and develop strategies for transitioning existing data processes. Evaluate cloud migration approaches and share technical experience and recommendations with Epic, including representing NYP at Epic XGM and presenting on SQL Agent replacement, connectivity, authentication, and Cogito Cloud operational considerations.
+
+**Categories:**
+- Digital & Tech Transformation
+- Lead in Quality & Outcomes
+- Efficiency/Timeliness/Flow
+
+**Status:** On Track
+
+---
+
+## GOAL 3
+
+**Goal:** Modernize ETL and Data Orchestration Through Azure Data Factory and Python
+
+**Description:**
+
+Establish and implement Azure Data Factory as a modern alternative to legacy SQL Server Agent and SSIS processes. Collaborate with Cloud Engineering to establish infrastructure, develop reusable pipeline architecture, and transition existing workflows to cloud-based processing. Develop and implement multiple production pipelines that have replaced existing SQL Server Agent jobs. As the team has become increasingly familiar with Azure Data Factory, adoption has accelerated, enabling colleagues to independently develop pipelines and continue modernizing legacy processes at a faster pace. Convert and test existing SSIS processes, including the larger downstream migration initiative. Work with Epic and engineering teams to benchmark and optimize compute and networking performance. Train and support colleagues in adopting Azure Data Factory and develop Python-based solutions for specialized data processing and scheduled Excel extracts.
+
+**Categories:**
+- Digital & Tech Transformation
+- Operating Efficiency
+- Efficiency/Timeliness/Flow
+
+**Status:** On Track
+
+---
+
+## GOAL 4
+
+**Goal:** Maintain Enterprise Data Reliability, Operational Continuity, and Healthcare Data Integrations
+
+**Description:**
+
+Maintain the accuracy, availability, and reliability of downstream data operations across Epic, SQL Server, and Snowflake environments. Manage ETL changes resulting from Epic database maintenance and upgrades, validate replication and data synchronization, and coordinate necessary table re-extractions. Support production upgrades, server maintenance, replication infrastructure, and disaster recovery testing. Develop and maintain stored procedures and reporting processes for ongoing data validation and monitoring. Maintain critical healthcare data integrations, including ACO attribution, 340B, MD Audit, and Press Ganey reporting. Provide technical assistance and troubleshoot complex SQL, integration, and pipeline issues while supporting operational continuity, including after-hours maintenance and upgrade activities.
+
+**Categories:**
+- Lead in Quality & Outcomes
+- Operating Efficiency
+- Efficiency/Timeliness/Flow
+
+**Status:** On Track
+
+**end goal
+
+**start summary
+
 what do you determine as all my top projects for 2026 and how did you come to that conclusion
 
 Reasoned for 12s

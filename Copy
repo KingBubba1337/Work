@@ -1,67 +1,176 @@
-
-DECLARE @SQL VARCHAR(MAX);
-
-SELECT @SQL =
-    STUFF
-    (
-        (
-            SELECT
-                ' UNION ALL ' +
-                'SELECT ' +
-                '''' + TABLE_SCHEMA + '.' + TABLE_NAME + ''' AS TABLE_NAME, ' +
-                'COUNT_BIG(*) AS ROW_COUNT ' +
-                'FROM PROD.' +
-                QUOTENAME(TABLE_SCHEMA) + '.' +
-                QUOTENAME(TABLE_NAME) +
-                CASE
-                    WHEN NULLIF(LTRIM(RTRIM(CONDITION)), '') IS NOT NULL
-                    THEN ' WHERE ' + CONDITION
-                    ELSE ''
-                END
-            FROM dbo.TABLE_INVENTORY
-            WHERE ALIAS_VALUE = 'A'
-            ORDER BY TABLE_SCHEMA, TABLE_NAME
-            FOR XML PATH(''), TYPE
-        ).value('.', 'VARCHAR(MAX)'),
-        1,
-        11,
-        ''
-    );
-
--- Review generated SQL
-SELECT @SQL AS GENERATED_SQL;
-
--- Execute
-EXEC (@SQL);
-
-**************************************
+Complete Self Evaluation
+Self Evaluation: January - December 2026 Performance Review: Roy Oppewall
+Review Period
+Review Period
+01/01/2026 - 12/31/2026
+The year-end performance review process is a vital part of NYP’s culture promoting both individual and organizational success. Evaluate and rate your progress toward individual, team, and organizational goals, and how well you demonstrate the Values and Actions to Deliver Excellence.
 
 
-DECLARE @SQL VARCHAR(MAX);
 
-SELECT @SQL =
-    STRING_AGG(
-        CAST(
-            'SELECT ' +
-            '''' + TABLE_SCHEMA + '.' + TABLE_NAME + ''' AS TABLE_NAME, ' +
-            'COUNT_BIG(*) AS ROW_COUNT ' +
-            'FROM PROD.' +
-            QUOTENAME(TABLE_SCHEMA) + '.' +
-            QUOTENAME(TABLE_NAME) +
-            CASE
-                WHEN NULLIF(LTRIM(RTRIM(CONDITION)), '') IS NOT NULL
-                THEN ' WHERE ' + CONDITION
-                ELSE ''
-            END
-            AS VARCHAR(MAX)
-        ),
-        ' UNION ALL '
-    )
-FROM dbo.TABLE_INVENTORY
-WHERE ALIAS_VALUE = 'A';
+Please review the following:
 
--- Review generated SQL
-SELECT @SQL AS GENERATED_SQL;
+2026 Goals
+Values and Actions to Deliver Excellence
+When selecting an overall rating, consider that 2026 Goals and Values and Actions to Deliver Excellence each contribute to half (50%) of the overall rating. Use the comment box to substantiate your selection of rating.
 
--- Execute
-EXEC (@SQL);
+
+Review Period
+Review Period
+01/01/2026 - 12/31/2026
+The year-end performance review process is a vital part of NYP’s culture promoting both individual and organizational success. Evaluate and rate your progress toward individual, team, and organizational goals, and how well you demonstrate the Values and Actions to Deliver Excellence.
+
+
+
+Please review the following:
+
+2026 Goals
+Values and Actions to Deliver Excellence
+When selecting an overall rating, consider that 2026 Goals and Values and Actions to Deliver Excellence each contribute to half (50%) of the overall rating. Use the comment box to substantiate your selection of rating.
+
+
+
+Current Year Performance Goals
+In this section, document progress against this year's goals. Provide examples of accomplishments and, if applicable, include relevant target metrics and actual metrics.
+Click on each goal to update the status.
+To add additional goals, click on the Add button.
+Using the comment box located in the overall ratings section at the bottom of the form, please add any additional comments to help substantiate the overall rating, keeping employee goal completion in mind.
+
+
+Goal
+Goal
+
+Normal
+
+
+
+
+
+
+
+
+Epic XGM Cogito Cloud Presentation
+
+Description
+Description
+
+Normal
+
+
+
+
+
+
+
+
+Present with Rhea Jara / Mike Wolfson at Epic in Wisconsin. Provide insight at Epic to explain the ups and downs of operating in Cogito Cloud along with Clarity. 
+
+Due Date
+Due Date
+current value is 5/5/2026
+05
+05
+2026
+Category
+Category
+"Select multiple." 2 items selected, *Deliver Differentiated Experience, Actions To Deliver Excellence
+
+
+Status
+Status
+Completed
+Completed On
+Completed On
+current value is 5/1/2026
+05
+01
+2026
+Goal
+Goal
+
+Normal
+
+
+
+
+
+
+
+
+Learn Fivetran and Snowflake, migrate Clarity tables to Snowflake.
+
+Description
+Description
+
+Normal
+
+
+
+
+
+
+
+
+Learn and utilize Fivetran API and load revenue tables to snowflake. Also work with engineers to troubleshoot connector issues and validate data correctness. 
+
+Due Date
+Due Date
+current value is 12/31/2026
+12
+31
+2026
+Category
+Category
+"Select multiple." 2 items selected, Digital & Tech Transformation, Efficiency/Timeliness/Flow
+
+
+Status
+Status
+Completed
+Completed On
+Completed On
+current value is 9/1/2026
+09
+01
+2026
+Goal
+Goal
+
+Normal
+
+
+
+
+
+
+
+
+Move downstream data feed to Cogito Cloud using Azure Data Factory
+
+Description
+Description
+
+Normal
+
+
+
+
+
+
+
+
+Learn Azure data factory and migrate SSIS packages to data pipelines. Figure out how to apply logic with new data factory components. Work with Epic to see what has changed and what new drivers and technology could replace our SSIS agent. Explore using python for generating certain file extracts and data flows.
+
+Due Date
+Due Date
+current value is 11/30/2026
+11
+30
+2026
+Category
+Category
+"Select multiple." 2 items selected, *Operating Efficiency, Digital & Tech Transformation
+
+
+Status
+Status
+On Track

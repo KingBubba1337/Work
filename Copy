@@ -1,3 +1,262 @@
+what do you determine as all my top projects for 2026 and how did you come to that conclusion
+
+Reasoned for 12s
+Your Top Projects of 2026
+Roy Oppewall | Business Intelligence Data Architect | NewYork-Presbyterian
+
+Based on your 2026 project documentation, emails, Teams discussions, technical deliverables, and updates to Rhea Jara, I identify 8 major project areas that best represent your work.
+
+My overall conclusion is that 2026 was primarily a data-platform modernization year for you, centered on Epic Cogito Cloud, Snowflake, Fivetran, and replacing legacy SQL Server workflows.
+
+This is a prioritization of your documented work, not a formal performance rating.
+
+1. Epic Clarity and Caboodle Migration to Snowflake
+Major strategic initiative
+
+You worked on moving Epic healthcare data into Snowflake through Fivetran.
+
+Your documented responsibilities included:
+
+Configuring Fivetran connectors for Clarity and Caboodle.
+Establishing Snowflake destination databases and permissions.
+Validating replication accuracy.
+Troubleshooting source-to-destination row-count differences.
+Managing high-priority and revenue-specific connectors.
+Identifying duplicate tables across Snowflake databases.
+Coordinating technical issues with Fivetran engineers.
+Notable technical work:
+
+You investigated a Caboodle ReceivedClaimFact replication discrepancy involving approximately 6.53 million surplus rows. The investigation identified missing primary-key handling as the cause.
+
+You also developed a C# utility using the Fivetran API to retrieve connector tables and support parallel row-count validation.
++1
+
+Why this is a top project: It represents a foundational change in how NYP replicates, stores, and validates enterprise healthcare data.
+
+2. Epic Cogito Cloud Migration
+Major strategic initiative
+
+You participated in NYP's transition from Epic Hosted SQL Server to Epic Cogito Cloud using Microsoft Fabric.
+
+Your work included:
+
+Testing Fabric SQL endpoint connectivity.
+Recreating custom SQL tables and stored procedures.
+Supporting downstream Clarity migration.
+Investigating cloud query-performance limitations.
+Testing Azure Data Factory connectivity.
+Supporting cloud reporting compatibility.
+In December, you recreated custom tables and stored procedures needed for reporting and established their population schedule.
+
+You also worked with Mike Wolfson and cloud engineering on integration-runtime connectivity.
++1
+
+Why this is a top project: It required adapting existing data engineering processes to a fundamentally different architecture.
+
+3. SQL Agent and SSIS Modernization
+Major strategic initiative
+
+You worked on replacing legacy SQL Agent and SSIS processes with cloud-compatible orchestration.
+
+Technologies
+Azure Data Factory
+Python
+SQL stored procedures
+Microsoft Fabric
+ODBC
+CI/CD
+Your work included:
+
+Inventorying existing SQL jobs.
+Identifying migration dependencies.
+Evaluating replacement technologies.
+Creating and testing ADF pipelines.
+Preparing validation files before production cutover.
+A concrete example was the NYC_Strata migration, where you coordinated stored-procedure readiness and planned ADF output validation with Alexandra Kleanthous.
++1
+
+Why this is a top project: It addresses a major operational dependency of the Cogito Cloud migration.
+
+4. Downstream Data Architecture and Migration
+Major strategic initiative
+
+You worked on maintaining and redesigning downstream Clarity data delivery for NYP, Weill Cornell Medicine, Columbia, and related environments.
+
+Your work included:
+
+Downstream table inventories.
+Revenue and clinical data separation.
+Service-area filtering.
+Incremental extraction logic.
+Table-size analysis.
+Replication validation.
+Re-extractions after Epic upgrades.
+Downstream migration planning.
+Your documentation includes detailed revenue-filtering logic and large-table capacity analysis.
+
+For example, your WCM downstream inventory identifies SERVICE_BENEFITS, ACCESS_PROV, and CLARITY_TDL_TRAN among the largest tables.
++1
+
+Why this is a top project: Downstream data delivery supports multiple organizations and critical reporting systems.
+
+5. Snowflake Platform Development and Administration
+Major platform initiative
+
+Beyond Fivetran replication, you worked on Snowflake infrastructure and operational processes.
+
+Your activities included:
+
+Snowflake database and schema setup.
+User access and permissions.
+Snowflake tasks and scheduling.
+Azure-to-Snowflake data ingestion.
+Data-drop architecture.
+Data validation.
+User onboarding and training coordination.
+You also created technical documentation describing how to configure scheduled Snowflake tasks using CRON expressions and stored procedures.
++2
+
+Why this is a top project: It supports the long-term operational foundation of NYP's Snowflake environment.
+
+6. Epic Upgrade, Replication, and Data Quality Management
+Major operational initiative
+
+You supported Epic upgrades and maintained downstream data consistency.
+
+Your documented work included:
+
+Validating Clarity replication servers.
+Coordinating table re-extractions.
+Investigating data variances.
+Supporting Epic maintenance windows.
+Updating row-tracking configurations.
+Resolving SQL Server driver compatibility problems.
+In December, you updated approximately 20 SSIS packages for a SQL Server migration and identified a BypassPrepare workaround for parameter-related errors.
+
+You subsequently confirmed completion of downstream processing.
++2
+
+Why this matters: These activities helped maintain data availability during infrastructure changes.
+
+7. ACO Attribution and Healthcare Data Integration
+Major business-facing initiative
+
+You supported the quarterly ACO attribution process.
+
+Your responsibilities included:
+
+Generating attribution roster files.
+Investigating locked patient records.
+Validating DM_ACO, ROSTER_PERIOD, and IDENTITY_ID.
+Updating attribution history.
+Reconciling downstream destinations.
+Preparing EEF data loads.
+For Q3 2026, you generated the roster on November 25 and were assigned additional validation and reconciliation work in December.
+
+You also supported other healthcare integrations, including:
+
+340B medication utilization extracts.
+MD Audit updates.
+Press Ganey reporting automation.
+Why this matters: These projects directly connect technical data infrastructure to healthcare reporting and operational requirements.
+
+8. Epic XGM Technical Presentation and Knowledge Sharing
+Major knowledge-sharing initiative
+
+You contributed to NYP's May 2026 Epic XGM presentation, An Early Bird's Guide to Cogito Cloud.
+
+Your technical presentation responsibilities included:
+
+ETL migration challenges.
+SSIS-to-Python conversion.
+ODBC connectivity.
+SQL Agent replacement.
+Reporting workflow redesign.
+Lessons learned from cloud adoption.
+You worked alongside Mike Wolfson, Rhea Jara, and Brian Cooper.
+
+Why this matters: The presentation shared NYP's early cloud-migration experience with the broader Epic community.
++1
+
+How I Reached These Conclusions
+I used four criteria to determine which work qualified as a major project.
+
+Criterion	What I Looked For
+Strategic importance	Does the initiative support NYP's long-term data architecture?
+Technical scope	Does it involve multiple systems, integrations, or technologies?
+Your direct involvement	Is there evidence of work you personally performed or coordinated?
+Sustained activity	Does the work appear across multiple dates, deliverables, or discussions?
+Strongest evidence
+1. Your own workload documentation
+
+Your August 26 FTE tracking identifies Fivetran connector setup, troubleshooting, Snowflake development, modeling, and Cogito Cloud validation as major work activities.
+
+This is particularly useful because it documents how you categorized your own work.
+
+2. Your December 15 project update
+
+Your email Roy Oppewall Projects and Tasks 12/15/26 identifies ongoing work involving:
+
+Replication servers.
+Downstream re-extractions.
+SQL job migration.
+Azure Data Factory.
+ACO attribution.
+Fivetran Clarity.
+Fivetran Caboodle.
+Fivetran Cogito Cloud.
+3. Your technical deliverables
+
+You created or maintained project inventories, validation workbooks, migration documentation, and operational procedures throughout 2026.
+
+4. Your direct technical communications
+
+Your emails and Teams conversations establish specific actions, technical problems, proposed solutions, and implementation status.
+
+I gave greater weight to documented deliverables than to meeting invitations or project mentions.
+
+My Overall Assessment
+I would organize your 2026 accomplishments into four major themes:
+
+Theme	Projects
+Cloud Modernization	Epic Cogito Cloud, SQL Agent/SSIS migration
+Enterprise Data Platform	Snowflake, Fivetran, Clarity/Caboodle replication
+Data Reliability	Downstream architecture, replication validation, Epic upgrades
+Business Enablement	ACO attribution, healthcare integrations, XGM knowledge sharing
+What stands out
+Your work connects several major initiatives that might otherwise be described separately:
+
+Epic Clarity → Fivetran → Snowflake → Data Validation → Downstream Analytics
+
+At the same time, you were supporting the transition from traditional SQL Server and SSIS processes to Microsoft Fabric and Azure Data Factory.
+
+That combination makes enterprise data migration, integration modernization, and data reliability the strongest themes for describing your 2026 work.
+
+My recommendation for your 2026 accomplishments summary
+Lead with these five project areas:
+
+Epic Clarity/Caboodle to Snowflake Migration
+Epic Cogito Cloud Transition
+SQL Agent and SSIS Modernization
+Enterprise Downstream Data Architecture
+Snowflake Platform Development and Data Quality
+Then present ACO attribution, production reliability, and Epic XGM as additional contributions.
+
+This emphasizes the scale and technical significance of your work without implying that every migration was fully completed by year-end.
+
+**End eval
+
+Important XGM Topics:
+Roy Oppewall: Data Engineering
+Migrating SSIS packages to Python
+Replacing SQL Agent jobs
+ODBC connectivity and authentication
+SQL query and connection-string redesign
+SSRS and downstream reporting changes
+Scheduling, monitoring, and error handling
+
+
+
 CATEGORIES:
 
 *Lead in Quality & Outcomes
